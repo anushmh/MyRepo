@@ -27,3 +27,4 @@ docker kill "container name/Id"
 jenkins pipeline
  stages 
  stage  232665
+gitttt dec1
